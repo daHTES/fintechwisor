@@ -1,0 +1,74 @@
+async function fetchPPCryptoData() {
+
+    const url = `${window.location.origin}/wp-json/pivot-points-crypto/v1/data/`;
+
+    try {
+        const response = await fetch(url);
+        const data = await response.json();
+        if (response.ok) {
+            renderPPCryptoTables(data);
+        } else {
+            console.error('Ошибка загрузки данных:', data.message);
+        }
+    } catch (error) {
+        console.error('Ошибка выполнения запроса:', error);
+    }
+}
+
+
+
+
+
+
+
+function renderPPCryptoTables(ppData) {
+
+    const types = ['classic', 'fibonacci', 'camarilla', 'vudi', 'demark'];
+
+    types.forEach(type => {
+        
+        const container = document.querySelector(`.widget-container-pivot-point-crypto-${type}`);
+        
+        if (!container) {
+            // Если контейнер не найден, просто пропустить его
+            console.warn(`Контейнер с классом .widget-container-pivot-point-crypto-${type} не найден`);
+            return;
+        }
+
+
+
+        let tableHTML = `
+            <table class="pivot-point-crypto-${type}">
+                <thead>
+                    <tr>
+                        <th>Криптовалюта</th>
+                        ${Object.keys(ppData[Object.keys(ppData)[0]][type]).map(level => `<th>${level}</th>`).join('')}
+                    </tr>
+                </thead>
+                <tbody>
+                    ${Object.entries(ppData).map(([crypto, values]) => `
+                        <tr>
+                            <td>${crypto}</td>
+                            ${Object.values(values[type]).map(value => value !== null ? `<td>${value.toFixed(5)}</td>` : '<td>-</td>').join('')}
+                        </tr>
+                    `).join('')}
+                </tbody>
+            </table>
+        `;
+        container.innerHTML = tableHTML;
+    });
+}
+
+document.addEventListener('DOMContentLoaded', () => {
+
+    const requiredContainers = ['classic', 'fibonacci', 'camarilla', 'vudi', 'demark']
+        .map(type => document.querySelector(`.widget-container-pivot-point-crypto-${type}`))
+        .filter(Boolean);
+
+    if (requiredContainers.length > 0) {
+        // Запускаем скрипт только если есть хотя бы один контейнер
+        fetchPPCryptoData();
+    } else {
+        console.warn('Ни одного контейнера виджета не найдено на этой странице.');
+    }
+});

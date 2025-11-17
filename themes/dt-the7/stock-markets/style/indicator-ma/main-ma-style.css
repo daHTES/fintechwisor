@@ -1,0 +1,124 @@
+/* Общие стили для всех таблиц */
+
+.technical-analysis-commodities-brent-table .hold,
+.technical-analysis-commodities-gold-table .hold,
+.technical-analysis-commodities-silver-table .hold,
+.technical-analysis-commodities-gas-table .hold,
+.technical-analysis-commodities-wti-table .hold,
+.technical-analysis-commodities-platinum-table .hold,
+
+.technical-analysis-crypto-tether-table .hold,
+.technical-analysis-crypto-ethereum-table .hold,
+.technical-analysis-crypto-litecoin-table .hold,
+.technical-analysis-crypto-tron-table .hold,
+.technical-analysis-crypto-solana-table .hold,
+
+.technical-analysis-indices-dax-table .hold,
+.technical-analysis-indices-ftse-table .hold,
+.technical-analysis-indices-sp-table .hold,
+.technical-analysis-indices-nasdaq-table .hold,
+.technical-analysis-indices-dow-jones-table .hold,
+
+.technical-analysis-forex-eur-usd-table .hold,
+.technical-analysis-forex-eur-pln-table .hold,
+.technical-analysis-forex-eur-chf-table .hold,
+.technical-analysis-forex-aud-usd-table .hold,
+.technical-analysis-forex-usd-jpy-table .hold,
+.technical-analysis-forex-usd-cad-table .hold,
+.technical-analysis-forex-usd-chf-table .hold,
+.technical-analysis-forex-usd-gbp-table .hold,
+
+.rsi-table-crypto .hold,
+.rsi-table-commodities .hold,
+.rsi-table-forex .hold,
+.rsi-table-indices .hold,
+
+.ma-table-forex .hold, 
+.ma-table-commodities .hold, 
+.ma-table-indices .hold, 
+.ma-table-crypto .hold {
+    color: black;
+    font-weight: bold;
+}
+
+.technical-analysis-commodities-brent-table .buy,
+.technical-analysis-commodities-gold-table .buy,
+.technical-analysis-commodities-silver-table .buy,
+.technical-analysis-commodities-gas-table .buy,
+.technical-analysis-commodities-wti-table .buy,
+.technical-analysis-commodities-platinum-table .buy,
+
+.technical-analysis-crypto-tether-table .buy,
+.technical-analysis-crypto-ethereum-table .buy,
+.technical-analysis-crypto-litecoin-table .buy,
+.technical-analysis-crypto-tron-table .buy,
+.technical-analysis-crypto-solana-table .buy,
+
+.technical-analysis-indices-dax-table .buy,
+.technical-analysis-indices-ftse-table .buy,
+.technical-analysis-indices-sp-table .buy,
+.technical-analysis-indices-nasdaq-table .buy,
+.technical-analysis-indices-dow-jones-table .buy,
+
+.technical-analysis-forex-eur-usd-table .buy,
+.technical-analysis-forex-eur-pln-table .buy,
+.technical-analysis-forex-eur-chf-table .buy,
+.technical-analysis-forex-aud-usd-table .buy,
+.technical-analysis-forex-usd-jpy-table .buy,
+.technical-analysis-forex-usd-cad-table .buy,
+.technical-analysis-forex-usd-chf-table .buy,
+.technical-analysis-forex-usd-gbp-table .buy,
+
+.rsi-table-crypto .buy,
+.rsi-table-commodities .buy,
+.rsi-table-forex .buy,
+.rsi-table-indices .buy,
+
+.ma-table-forex .buy, 
+.ma-table-commodities .buy, 
+.ma-table-indices .buy, 
+.ma-table-crypto .buy {
+    color: green;
+    font-weight: bold;
+}
+
+.technical-analysis-commodities-brent-table .sell,
+.technical-analysis-commodities-gold-table .sell,
+.technical-analysis-commodities-silver-table .sell,
+.technical-analysis-commodities-gas-table .sell,
+.technical-analysis-commodities-wti-table .sell,
+.technical-analysis-commodities-platinum-table .sell,
+
+.technical-analysis-crypto-tether-table .sell,
+.technical-analysis-crypto-ethereum-table .sell,
+.technical-analysis-crypto-litecoin-table .sell,
+.technical-analysis-crypto-tron-table .sell,
+.technical-analysis-crypto-solana-table .sell,
+
+.technical-analysis-indices-dax-table .sell,
+.technical-analysis-indices-ftse-table .sell,
+.technical-analysis-indices-sp-table .sell,
+.technical-analysis-indices-nasdaq-table .sell,
+.technical-analysis-indices-dow-jones-table .sell,
+
+.technical-analysis-forex-eur-usd-table .sell,
+.technical-analysis-forex-eur-pln-table .sell,
+.technical-analysis-forex-eur-chf-table .sell,
+.technical-analysis-forex-aud-usd-table .sell,
+.technical-analysis-forex-usd-jpy-table .sell,
+.technical-analysis-forex-usd-cad-table .sell,
+.technical-analysis-forex-usd-chf-table .sell,
+.technical-analysis-forex-usd-gbp-table .sell,
+
+.rsi-table-crypto .sell,
+.rsi-table-commodities .sell,
+.rsi-table-forex .sell,
+.rsi-table-indices .sell,
+
+.ma-table-forex .sell, 
+.ma-table-commodities .sell, 
+.ma-table-indices .sell, 
+.ma-table-crypto .sell {
+    color: red;
+    font-weight: bold;
+}

@@ -1,0 +1,44 @@
+{
+    "^NDX": {
+        "tenkan_sen": 24218.6845703125,
+        "kijun_sen": 24218.6845703125,
+        "senkou_span_a": 48700.55436197917,
+        "senkou_span_b": 263.1852213541679
+    },
+    "^GSPC": {
+        "tenkan_sen": 6513.804931640625,
+        "kijun_sen": 6513.804931640625,
+        "senkou_span_a": 13101.044840494793,
+        "senkou_span_b": 73.43497721354197
+    },
+    "^DJI": {
+        "tenkan_sen": 45757.8203125,
+        "kijun_sen": 45757.8203125,
+        "senkou_span_a": 91978.86067708334,
+        "senkou_span_b": 463.22005208333576
+    },
+    "^FTSE": {
+        "tenkan_sen": 9328.5,
+        "kijun_sen": 9328.5,
+        "senkou_span_a": 18775.9765625,
+        "senkou_span_b": 118.9765625
+    },
+    "^GDAXI": {
+        "tenkan_sen": 24028.0048828125,
+        "kijun_sen": 24028.0048828125,
+        "senkou_span_a": 47969.29134114583,
+        "senkou_span_b": -86.71842447916788
+    },
+    "^FCHI": {
+        "tenkan_sen": 7918.920166015625,
+        "kijun_sen": 7918.920166015625,
+        "senkou_span_a": 15912.153564453125,
+        "senkou_span_b": 74.313232421875
+    },
+    "^N225": {
+        "tenkan_sen": 45331.595703125,
+        "kijun_sen": 45331.595703125,
+        "senkou_span_a": 92327.29622395834,
+        "senkou_span_b": 1664.1048177083358
+    }
+}

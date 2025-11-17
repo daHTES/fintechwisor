@@ -1,0 +1,447 @@
+
+/*START FOREX*/
+.technical-profile-usdchf-container,
+.technical-profile-audusd-container,
+.technical-profile-eurpln-container,
+.technical-profile-gbpusd-container,
+.technical-profile-eurchf-container,
+.technical-profile-usdjpy-container,
+.technical-profile-usdcad-container,
+.technical-profile-eurusd-container,
+/*END FOREX*/
+
+/*START INDEX*/
+.technical-profile-dowjones-container,
+.technical-profile-nasdaq-container,
+.technical-profile-dax-container,
+.technical-profile-sp500-container,
+.technical-profile-ftse-container,
+/*END INDEX*/
+
+/*START Commotidies*/
+.technical-profile-wti-container,
+.technical-profile-brent-container,
+.technical-profile-gas-container,
+.technical-profile-gold-container,
+.technical-profile-platinum-container,
+.technical-profile-silver-container,
+/*END Commotidies*/
+
+/*START Crypto*/
+.technical-profile-ethereum-container,
+.technical-profile-litecoin-container,
+.technical-profile-tron-container,
+.technical-profile-solana-container,
+.technical-profile-tether-container
+/*END Crypto*/
+{
+  padding: 10px;
+  font-family: 'Raleway', sans-serif;
+}
+
+/*START FOREX*/
+p.technical-profile-usdchf-updated,
+p.technical-profile-audusd-updated,
+p.technical-profile-eurpln-updated,
+p.technical-profile-gbpusd-updated,
+p.technical-profile-eurchf-updated,
+p.technical-profile-usdcad-updated,
+p.technical-profile-usdjpy-updated,
+p.technical-profile-eurusd-updated,
+/*END FOREX*/
+
+/*START INDEX*/
+p.technical-profile-dowjones-updated,
+p.technical-profile-nasdaq-updated,
+p.technical-profile-dax-updated,
+p.technical-profile-sp500-updated,
+p.technical-profile-ftse-updated,
+/*END INDEX*/
+
+/*START Commotidies*/
+p.technical-profile-wti-updated,
+p.technical-profile-brent-updated,
+p.technical-profile-gas-updated,
+p.technical-profile-gold-updated,
+p.technical-profile-platinum-updated,
+p.technical-profile-silver-updated,
+/*END Commotidies*/
+
+/*START Crypto*/
+p.technical-profile-ethereum-updated,
+p.technical-profile-litecoin-updated,
+p.technical-profile-tron-updated,
+p.technical-profile-solana-updated,
+p.technical-profile-tether-updated
+/*END Crypto*/
+{
+    color: #1bb134;
+    font-family: 'Raleway', sans-serif;
+    font-weight: 500;
+    font-size: 18px;
+}
+
+/*START FOREX*/
+p.technical-profile-usdchf-title,
+p.technical-profile-audusd-title,
+p.technical-profile-eurpln-title,
+p.technical-profile-gbpusd-title,
+p.technical-profile-eurchf-title,
+p.technical-profile-usdcad-title,
+p.technical-profile-usdjpy-title,
+p.technical-profile-eurusd-title,
+/*END FOREX*/
+
+/*START INDEX*/
+p.technical-profile-dowjones-title,
+p.technical-profile-nasdaq-title,
+p.technical-profile-dax-title,
+p.technical-profile-sp500-title,
+p.technical-profile-ftse-title,
+/*END INDEX*/
+
+/*START Commotidies*/
+p.technical-profile-wti-title,
+p.technical-profile-brent-title,
+p.technical-profile-gas-title,
+p.technical-profile-gold-title,
+p.technical-profile-platinum-title,
+p.technical-profile-silver-title,
+/*END Commotidies*/
+
+/*START Crypto*/
+p.technical-profile-ethereum-title,
+p.technical-profile-litecoin-title,
+p.technical-profile-tron-title,
+p.technical-profile-solana-title,
+p.technical-profile-tether-title
+/*END Crypto*/
+{
+  font-weight: bold;
+  color: #444444;
+  margin: 10px 0 5px;
+}
+
+/*START FOREX*/
+.technical-profile-usdchf-row,
+.technical-profile-audusd-row,
+.technical-profile-eurpln-row,
+.technical-profile-gbpusd-row,
+.technical-profile-eurchf-row,
+.technical-profile-usdcad-row,
+.technical-profile-usdjpy-row,
+.technical-profile-eurusd-row,
+/*END FOREX*/
+
+/*START INDEX*/
+.technical-profile-dowjones-row,
+.technical-profile-nasdaq-row,
+.technical-profile-dax-row,
+.technical-profile-sp500-row,
+.technical-profile-ftse-row,
+/*END INDEX*/
+
+/*START Commotidies*/
+.technical-profile-wti-row,
+.technical-profile-brent-row,
+.technical-profile-gas-row,
+.technical-profile-gold-row,
+.technical-profile-platinum-row,
+.technical-profile-silver-row,
+/*END Commotidies*/
+
+/*START Crypto*/
+.technical-profile-ethereum-row,
+.technical-profile-litecoin-row,
+.technical-profile-tron-row,
+.technical-profile-solana-row,
+.technical-profile-tether-row
+/*END Crypto*/
+{
+  display: flex;
+  justify-content: space-between;
+  padding: 4px 0;
+  border-bottom: 1px solid #99d7e4;
+}
+
+/*START FOREX*/
+p.technical-profile-usdchf-row.span,
+p.technical-profile-audusd-row.span,
+p.technical-profile-eurpln-row.span,
+p.technical-profile-gbpusd-row.span,
+p.technical-profile-eurchf-row.span,
+p.technical-profile-usdcad-row.span,
+p.technical-profile-usdjpy-row.span,
+p.technical-profile-eurusd-row.span,
+/*END FOREX*/
+
+/*START INDEX*/
+p.technical-profile-dowjones-row.span,
+p.technical-profile-nasdaq-row.span,
+p.technical-profile-dax-row.span,
+p.technical-profile-sp500-row.span,
+p.technical-profile-ftse-row.span,
+/*END INDEX*/
+
+/*START Commotidies*/
+p.technical-profile-wti-row.span,
+p.technical-profile-brent-row.span,
+p.technical-profile-gas-row.span,
+p.technical-profile-gold-row.span,
+p.technical-profile-platinum-row.span,
+p.technical-profile-silver-row.span,
+/*END Commotidies*/
+
+/*START Crypto*/
+.technical-profile-ethereum-span,
+.technical-profile-litecoin-span,
+.technical-profile-tron-span,
+.technical-profile-solana-span,
+.technical-profile-tether-span
+/*END Crypto*/
+{
+  font-family: 'Raleway', sans-serif;
+  font-weight: 500;
+  color: #333333;
+  font-size: 14px;
+}
+
+/*START FOREX*/
+.technical-profile-usdchf-buy,
+.technical-profile-audusd-buy,
+.technical-profile-eurpln-buy,
+.technical-profile-gbpusd-buy,
+.technical-profile-eurchf-buy,
+.technical-profile-usdcad-buy,
+.technical-profile-usdjpy-buy,
+.technical-profile-eurusd-buy,
+/*END FOREX*/
+
+/*START INDEX*/
+.technical-profile-dowjones-buy,
+.technical-profile-nasdaq-buy,
+.technical-profile-dax-buy,
+.technical-profile-sp500-buy,
+.technical-profile-ftse-buy,
+/*END INDEX*/
+
+/*START Commotidies*/
+.technical-profile-wti-buy,
+.technical-profile-brent-buy,
+.technical-profile-gas-buy,
+.technical-profile-gold-buy,
+.technical-profile-platinum-buy,
+.technical-profile-silver-buy,
+/*END Commotidies*/
+
+/*START Crypto*/
+.technical-profile-ethereum-buy,
+.technical-profile-litecoin-buy,
+.technical-profile-tron-buy,
+.technical-profile-solana-buy,
+.technical-profile-tether-buy
+/*END Crypto*/
+{
+  color: green;
+  font-weight: bold;
+}
+
+/*START FOREX*/
+.technical-profile-usdchf-sell,
+.technical-profile-audusd-sell,
+.technical-profile-eurpln-sell,
+.technical-profile-gbpusd-sell,
+.technical-profile-eurchf-sell,
+.technical-profile-usdcad-sell,
+.technical-profile-usdjpy-sell,
+.technical-profile-eurusd-sell,
+/*END FOREX*/
+
+/*START INDEX*/
+.technical-profile-dowjones-sell,
+.technical-profile-nasdaq-sell,
+.technical-profile-dax-sell,
+.technical-profile-sp500-sell,
+.technical-profile-ftse-sell,
+/*END INDEX*/
+
+/*START Commotidies*/
+.technical-profile-wti-sell,
+.technical-profile-brent-sell,
+.technical-profile-gas-sell,
+.technical-profile-gold-sell,
+.technical-profile-platinum-sell,
+.technical-profile-silver-sell,
+/*END Commotidies*/
+
+/*START Crypto*/
+.technical-profile-ethereum-sell,
+.technical-profile-litecoin-sell,
+.technical-profile-tron-sell,
+.technical-profile-solana-sell,
+.technical-profile-tether-sell
+/*END Crypto*/
+{
+  color: red;
+  font-weight: bold;
+}
+
+/*START FOREX*/
+.technical-profile-usdchf-hold,
+.technical-profile-audusd-hold,
+.technical-profile-eurpln-hold,
+.technical-profile-gbpusd-hold,
+.technical-profile-eurchf-hold,
+.technical-profile-usdcad-hold,
+.technical-profile-usdjpy-hold,
+.technical-profile-eurusd-hold,
+/*END FOREX*/
+
+/*START INDEX*/
+.technical-profile-dowjones-hold,
+.technical-profile-nasdaq-hold,
+.technical-profile-dax-hold,
+.technical-profile-sp500-hold,
+.technical-profile-ftse-hold,
+/*END INDEX*/
+
+/*START Commotidies*/
+.technical-profile-wti-hold,
+.technical-profile-brent-hold,
+.technical-profile-gas-hold,
+.technical-profile-gold-hold,
+.technical-profile-platinum-hold,
+.technical-profile-silver-hold,
+/*END Commotidies*/
+
+/*START Crypto*/
+.technical-profile-ethereum-hold,
+.technical-profile-litecoin-hold,
+.technical-profile-tron-hold,
+.technical-profile-solana-hold,
+.technical-profile-tether-hold
+/*END Crypto*/
+{
+  color: black;
+  font-weight: bold;
+}
+
+/*START FOREX*/
+.technical-profile-usdchf-up,
+.technical-profile-audusd-up,
+.technical-profile-eurpln-up,
+.technical-profile-gbpusd-up,
+.technical-profile-eurchf-up,
+.technical-profile-usdcad-up,
+.technical-profile-usdjpy-up,
+.technical-profile-eurusd-up,
+/*END FOREX*/
+
+/*START INDEX*/
+.technical-profile-dowjones-up,
+.technical-profile-nasdaq-up,
+.technical-profile-dax-up,
+.technical-profile-sp500-up,
+.technical-profile-ftse-up,
+/*END INDEX*/
+
+/*START Commotidies*/
+.technical-profile-wti-up,
+.technical-profile-brent-up,
+.technical-profile-gas-up,
+.technical-profile-gold-up,
+.technical-profile-platinum-up,
+.technical-profile-silver-up,
+/*END Commotidies*/
+
+/*START Crypto*/
+.technical-profile-ethereum-up,
+.technical-profile-litecoin-up,
+.technical-profile-tron-up,
+.technical-profile-solana-up,
+.technical-profile-tether-up
+/*END Crypto*/
+{
+  color: green;
+}
+
+/*START FOREX*/
+.technical-profile-usdchf-down,
+.technical-profile-audusd-down,
+.technical-profile-eurpln-down,
+.technical-profile-gbpusd-down,
+.technical-profile-eurchf-down,
+.technical-profile-usdcad-down,
+.technical-profile-usdjpy-down,
+.technical-profile-eurusd-down,
+/*END FOREX*/
+
+/*START INDEX*/
+.technical-profile-dowjones-down,
+.technical-profile-nasdaq-down,
+.technical-profile-dax-down,
+.technical-profile-sp500-down,
+.technical-profile-ftse-down,
+/*END INDEX*/
+
+/*START Commotidies*/
+.technical-profile-wti-down,
+.technical-profile-brent-down,
+.technical-profile-gas-down,
+.technical-profile-gold-down,
+.technical-profile-platinum-down,
+.technical-profile-silver-down,
+/*END Commotidies*/
+
+/*START Crypto*/
+.technical-profile-ethereum-down,
+.technical-profile-litecoin-down,
+.technical-profile-tron-down,
+.technical-profile-solana-down,
+.technical-profile-tether-down
+/*END Crypto*/
+{
+  color: red;
+}
+
+
+/* Мобильная адаптация */
+@media (max-width: 768px) {
+    .technical-profile-usdchf-row,
+    .technical-profile-audusd-row,
+   .technical-profile-eurpln-row,
+  .technical-profile-gbpusd-row,
+  .technical-profile-eurchf-row,
+  .technical-profile-usdcad-row,
+  .technical-profile-usdjpy-row,
+  .technical-profile-eurusd-row,
+  
+  /*START INDEX*/
+.technical-profile-dowjones-row,
+.technical-profile-nasdaq-row,
+.technical-profile-dax-row,
+.technical-profile-sp500-row,
+.technical-profile-ftse-row,
+    /*END INDEX*/
+    
+    /*START Commotidies*/
+.technical-profile-wti-row,
+.technical-profile-brent-row,
+.technical-profile-gas-row,
+.technical-profile-gold-row,
+.technical-profile-platinum-row,
+.technical-profile-silver-row,
+    /*END Commotidies*/
+    
+    /*START Crypto*/
+.technical-profile-ethereum-row,
+.technical-profile-litecoin-row,
+.technical-profile-tron-row,
+.technical-profile-solana-row,
+.technical-profile-tether-row
+/*END Crypto*/
+    {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
